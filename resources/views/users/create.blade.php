@@ -6,7 +6,7 @@
 <div class="page-header">
     <h1><i class="bi bi-person-plus"></i> Add New User</h1>
     <p>Create a new system user account</p>
-
+</div>
 
 <div class="row justify-content-center">
     <div class="col-lg-7">
@@ -25,7 +25,7 @@
                     @error('name')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="mb-3">
                     <label for="email" class="form-label">Email Address *</label>
@@ -38,7 +38,7 @@
                     @error('email')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="mb-3">
                     <label for="role" class="form-label">Role *</label>
@@ -55,7 +55,7 @@
                     @error('role')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <hr class="my-4">
                 <h6 class="mb-3"><i class="bi bi-lock"></i> Set Password</h6>
@@ -71,11 +71,11 @@
                         <button class="btn btn-outline-secondary" type="button" id="togglePassword">
                             <i class="bi bi-eye" id="eyeIcon"></i>
                         </button>
-                    
+                    </div>
                     @error('password')
                         <div class="invalid-feedback d-block">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="mb-4">
                     <label for="password_confirmation" class="form-label">Confirm Password *</label>
@@ -86,7 +86,7 @@
                            placeholder="Repeat password"
                            required>
                     <div id="passwordMatch" class="form-text">
-                
+                </div>
 
                 <div class="d-flex gap-2">
                     <button type="submit" class="btn btn-primary">
@@ -95,13 +95,14 @@
                     <a href="{{ route('users.index') }}" class="btn btn-secondary">
                         <i class="bi bi-x-circle"></i> Cancel
                     </a>
-                
+                </div>
             </form>
-        
-    
+        </div></div>
+    </div>
+</div>
+</div></div></div></div></div>
 
-
-@section('scripts')
+@push('scripts')
 <script>
 $(document).ready(function () {
     // Toggle password visibility
@@ -131,5 +132,5 @@ $(document).ready(function () {
     });
 });
 </script>
-@endsection
+@endpush
 @endsection

@@ -28,7 +28,7 @@
                     @error('product_id')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 {{-- AJAX: live stock info panel --}}
                 <div id="stockInfoPanel" class="alert alert-info d-none mb-3">
@@ -45,11 +45,11 @@
                             <span id="ajaxLowBadge" class="badge d-none ms-1"
                                   style="background:#e74c3c;color:white;">Low Stock</span>
                         </span>
-                    
-                
+                    </div>
+                </div>
                 <div id="stockLoading" class="text-muted small mb-2 d-none">
                     <span class="spinner-border spinner-border-sm me-1"></span> Loading stock info...
-                
+                </div>
 
                 <div class="mb-3">
                     <label for="supplier_id" class="form-label">Supplier</label>
@@ -65,7 +65,7 @@
                     @error('supplier_id')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="mb-3">
                     <label for="quantity" class="form-label">Quantity *</label>
@@ -75,7 +75,7 @@
                     @error('quantity')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="mb-3">
                     <label for="transaction_date" class="form-label">Transaction Date *</label>
@@ -85,7 +85,7 @@
                     @error('transaction_date')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="mb-3">
                     <label for="remarks" class="form-label">Remarks</label>
@@ -95,7 +95,7 @@
                     @error('remarks')
                         <div class="invalid-feedback">{{ $message }}
                     @enderror
-                
+                </div>
 
                 <div class="d-flex gap-2">
                     <button type="submit" class="btn btn-success">
@@ -104,11 +104,12 @@
                     <a href="{{ route('dashboard') }}" class="btn btn-secondary">
                         <i class="bi bi-x-circle"></i> Cancel
                     </a>
-                
+                </div>
             </form>
-        
-    
-
+        </div></div>
+    </div>
+</div>
+</div>
 @endsection
 
 @push('scripts')
